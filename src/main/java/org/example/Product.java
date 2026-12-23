@@ -100,6 +100,10 @@ public class Product {
         }
     }
     public void printStatistics() {
+        if (product.isEmpty()) {
+            System.out.println("Warehouse is empty, total inventory value: 0.00");
+            return;
+        }
         int totalPositions = product.size();
         int totalItems = 0;
         double totalCost = 0.0;
@@ -113,6 +117,6 @@ public class Product {
         System.out.println("Unique products: " + totalPositions);
         System.out.println("Total items in stock: " + totalItems);
         System.out.println("Out of stock count: " + outOf.size());
-        System.out.println("Total inventory value: " + totalCost);
+        System.out.printf("Total inventory value: %.2f%n", totalCost);
     }
 }
