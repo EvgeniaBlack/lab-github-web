@@ -50,6 +50,7 @@ buildNumber.properties
 .mvn/timing.properties
 
 # --- Java ---
+.idea/
 *.class
 *.jar
 *.war
