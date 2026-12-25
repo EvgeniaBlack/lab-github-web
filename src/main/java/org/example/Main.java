@@ -7,5 +7,6 @@ public class Main {
 
         Product manager = new Product();
         manager.start();
+        System.out.println("New code");
     }
 }
